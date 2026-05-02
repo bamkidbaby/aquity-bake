@@ -11,7 +11,7 @@ import CartPage from "./components/CartPage";
 import ProfilePage from "./components/ProfilePage";
 import BottomNav from "./components/BottomNav";
 
-const WHATSAPP_NUMBER = "2348012345678";
+const WHATSAPP_NUMBER = "2347041078074";
 
 // Initialize demo users in localStorage
 const initializeDemoUsers = () => {
